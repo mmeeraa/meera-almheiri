@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 30;
+}
+
+main {
+    background-color: lightgray;
+}
+
+h1 {
+    color: rgb(128, 0, 38);
+    font-family: urbanist;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+
+    position: relative;
+    left: 2em;
+    bottom: 1em;
+}
+
+h2.relative {
+    background-color: darkgrey;
+    position: relative
+    top: 1em;
+    bottom: 1em;
+}
+
+h2.absolute {
+    background-color: pink;
+    position: absolute
+    top: 1em;
+    bottom: 1em;
+}
+
+h2.fixed {
+    background-color: purple;
+    position: fixed
+    top: 1em;
+    bottom: 1em;
+}
+
+h2.sticky {
+    background-color: navy;
+    position: sticky
+    top: 1em;
+    bottom: 1em;
+}
+
+p {
+    background-color: lightblue;
+    margin: 2em;
+    margin-top: 10em;
+    padding: 2em;
+    padding: 2em 20em;
+    padding: 1em, 5em, 10em, 20em
+    border: 10px dashed red;
+}
+
+.list {
+    background-color: yellow;
+}
+
+span.list{
+    display: inline-block;
+    width: 200px;
+    height: 100px;
+}
+
+.list a {
+    color: aqua;
+}
+
